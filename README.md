@@ -9,7 +9,7 @@ A single-file, Colab-ready pipeline for the [Home Credit Default Risk](https://w
 
 **Measured:** ~**0.77799 leaderboard AUC** (0.778–0.779 depending on seed and blend) on the 32-column application data. The twin stage adds roughly **+0.001 to +0.003 AUC** over the plain blend, validated with group cross-validation.
 
-> **Honest expectations.** On the public leaderboard the CPU-only blend scored about **0.774**; the twin stage added about **+0.0016** on an earlier version. The GPU tree models improve on that; **0.80 is not reachable from these 32 columns** with this pipeline (or, realistically, any pipeline that doesn't use the auxiliary tables).
+> **Honest expectations.** On the public leaderboard the CPU-only blend scored about **0.774**; the twin stage added about **+0.0016** on an earlier version. The GPU tree models improve on that; **0.80 is not reachable from these 32 features(columns)** with this pipeline (or, realistically, any pipeline that doesn't use the auxiliary tables or any other data source besides the provided modded dataset).
 
 ---
 

@@ -13,7 +13,7 @@ A single-file, Colab-ready pipeline for the [Home Credit Default Risk](https://w
 
 ---
 
-## What's in the box
+## What's in the blend
 
 | Stage | What it does |
 |---|---|

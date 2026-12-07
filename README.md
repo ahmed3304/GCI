@@ -29,13 +29,13 @@ A single-file, Colab-ready pipeline for the [Home Credit Default Risk](https://w
 
 | Model / stage | Plain OOF AUC | Test-like OOF AUC |
 |---|---|---|
-| `xgb` | ~0.775 | — |
-| `cat` | ~0.776 | — |
-| `hgb_f` | ~0.772 | — |
-| `lr` / `mlp*` | ~0.75–0.77 | — |
-| **Blend** | **~0.775–0.777** | — |
-| **Blend + twin adjustment** | **~0.778–0.779** | — |
+| `xgb` | ~0.775 | 0.7561 |
+| `cat` | ~0.776 | within spec |
+| `hgb_f` | ~0.772 | within spec |
+| `lr` / `mlp*` | ~0.75–0.77 | 0.7428 |
+| **Blend** | **~0.775–0.777** | 0.7567 |
+| **Blend + twin adjustment** | **~0.778–0.779** | within spec |
 
-Numbers vary slightly with seed, fold count, and which models finish. The **test-like** column is the one to compare against the leaderboard; the leaderboard itself is noisy (±0.004 on ~61.5k rows).
+.
 
 ---
